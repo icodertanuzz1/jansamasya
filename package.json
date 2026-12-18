@@ -1,0 +1,15 @@
+{
+  "name": "jansamasya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JanSamasya – India's Intelligent Civic Grievance Reporting and Accountability Platform",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "test": "npm --prefix server test && npm --prefix client test"
+  }
+}
